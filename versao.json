@@ -1,4 +1,4 @@
 {
-  "versao": "1.14.6",
-  "novidades": "A IA manda todas as fotos do carro, responde o horário da loja e acompanha a conversa antes de passar o lead para você. O próximo contato no Syonet agora fica intercalado (até 12 por dia, em horários diferentes). Opcional: nome da sua loja na apresentação."
+  "versao": "1.14.12",
+  "novidades": "Aba WhatsApp: Liberar a IA (com recado sobre o cliente) e Parar a IA por número. A IA não entra em conversa que você está atendendo e nunca fala como IA. Lead que nunca respondeu recebe a próxima tentativa em vez de ir para você."
 }
