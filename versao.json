@@ -1,4 +1,4 @@
 {
-  "versao": "1.14.13",
-  "novidades": "Correção importante: a IA lê a conversa antes de mandar acompanhamento e não manda nada para quem já comprou, fechou, desistiu ou encerrou a conversa. Atualize logo."
+  "versao": "1.14.14",
+  "novidades": "Correção importante: antes de qualquer mensagem automática o robô lê a conversa e não manda nada para quem comprou, desistiu ou adiou (\"só ano que vem\", \"no momento não\"). Atualize logo e dê F5 no WhatsApp."
 }
