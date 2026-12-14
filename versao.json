@@ -1,1 +1,1 @@
-{ "versao": "1.14.21", "novidades": "Quando a IA pede para você tirar foto de um carro em preparação, ela não pausa mais a conversa e manda a resposta inteira para o cliente (antes cortava parte da resposta). Atualize e dê F5 no WhatsApp." }
+{ "versao": "1.14.22", "novidades": "Correções: a IA não chama mais você (nem pausa a conversa) por fotos antigas da troca, e o botão \"Liberar a IA\" da lista de pausadas volta a responder o que o cliente estava esperando, na hora. Confira o nome na lista antes de liberar. Atualize e dê F5 no WhatsApp." }
