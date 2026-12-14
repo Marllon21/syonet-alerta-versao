@@ -1,1 +1,1 @@
-{ "versao": "1.14.18", "novidades": "Correção: liberar a IA digitando o número voltou a responder o que o cliente já tinha mandado (na 1.14.17 a mensagem que estava esperando ficava sem resposta). Liberar pela lista de pausadas continua só para mensagens novas. Atualize e dê F5 no WhatsApp." }
+{ "versao": "1.14.19", "novidades": "Correção: liberar a IA digitando o número agora funciona também em conversas em que o WhatsApp esconde o número, e a IA olha a conversa na hora (antes podia demorar até 10 minutos). Atualize e dê F5 no WhatsApp." }
