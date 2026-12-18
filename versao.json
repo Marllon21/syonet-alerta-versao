@@ -1,1 +1,1 @@
-{ "versao": "1.14.28", "novidades": "Lead vencido que já respondeu volta a ser tratado pelo robô no dia seguinte, e a IA responde quem ficou esperando. Quem disse que não quer vai para \"Para descartar\". Registrar no Syonet não repete comentário e avisa quando a data não mudou. Atualize e dê F5 no WhatsApp." }
+{ "versao": "1.14.29", "novidades": "\"Registrar no Syonet tudo que o robô tentou\" agora grava o contato com nova data também nos leads de Campanha em que o cliente respondeu (antes virava só comentário e o lead ficava vermelho). Atualize e dê F5 no WhatsApp." }
