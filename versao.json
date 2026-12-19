@@ -1,1 +1,1 @@
-{ "versao": "1.14.29", "novidades": "\"Registrar no Syonet tudo que o robô tentou\" agora grava o contato com nova data também nos leads de Campanha em que o cliente respondeu (antes virava só comentário e o lead ficava vermelho). Atualize e dê F5 no WhatsApp." }
+{ "versao": "1.14.30", "novidades": "A IA agora entende quando o cliente pede picape (Strada, Toro, Hilux, S10, Rampage...) ou SUV. Antes ela não achava nenhuma e dizia que não tinha. Atualize e dê F5 no WhatsApp." }
