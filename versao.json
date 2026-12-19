@@ -1,1 +1,1 @@
-{ "versao": "1.14.30", "novidades": "A IA agora entende quando o cliente pede picape (Strada, Toro, Hilux, S10, Rampage...) ou SUV. Antes ela não achava nenhuma e dizia que não tinha. Atualize e dê F5 no WhatsApp." }
+{ "versao": "1.14.31", "novidades": "Cliente que diz que vai comprar mais pra frente (\"ano que vem\", \"mais pra frente\") não vai mais para Para descartar: o contato vai para a frente no Syonet e o robô volta a chamar na data. Atualize e dê F5 no WhatsApp." }
