@@ -1,1 +1,1 @@
-{ "versao": "1.14.31", "novidades": "Cliente que diz que vai comprar mais pra frente (\"ano que vem\", \"mais pra frente\") não vai mais para Para descartar: o contato vai para a frente no Syonet e o robô volta a chamar na data. Atualize e dê F5 no WhatsApp." }
+{ "versao": "1.14.32", "novidades": "Escrever a 1ª mensagem: a IA já coloca os carros do estoque que você citar no recado, com preço e link, e manda em mensagens separadas, como conversa. Só sai quando você clica em Enviar. Atualize e dê F5 no WhatsApp." }
